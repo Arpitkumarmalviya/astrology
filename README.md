@@ -1,0 +1,2 @@
+# astrology
+Application for shristi
